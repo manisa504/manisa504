@@ -2,7 +2,7 @@
 
 **AI Program and Product Lead | Senior Data Scientist | Microsoft Copilot Agent Builder**
 
-Portland, OR | [manisa.doc@gmail.com](mailto:manisa.doc@gmail.com) | [LinkedIn](https://www.linkedin.com/in/manisa-shah/) | [Copilot Portfolio](https://manisa504.github.io/ProjectOps-Copilot/) | [Website](https://manisa504.github.io/manisha_repo/)
+Portland, OR | [manisa.doc@gmail.com](mailto:manisa.doc@gmail.com) | [LinkedIn](https://www.linkedin.com/in/manisa-shah/) | [Copilot Portfolio](https://manisa504.github.io/ProjectOps-Copilot/) | [Website](https://manisa504.github.io/manisa.github.io/)
 
 I lead AI programs from idea to governed production. At GE Aerospace, I own delivery of the AI cost index model for Boeing and Airbus customers, from scope and schedule through validation, release, and executive reporting. The model cut fuel prediction error by 15% and replaced a paid data vendor. I also build Microsoft Copilot agents, and I give every agent a named owner, a test before release, and a review that decides whether it scales or stops.
 
