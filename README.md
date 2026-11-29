@@ -1,7 +1,5 @@
 # Manisha Shah
 
-<img src="https://raw.githubusercontent.com/manisa504/manisha_repo/main/public/assets/images/manisha_profile_pic.png" alt="Manisha Shah" width="140" align="right" />
-
 **AI Program and Product Lead | Senior Data Scientist | Microsoft Copilot Agent Builder**
 
 Portland, OR | [manisa.doc@gmail.com](mailto:manisa.doc@gmail.com) | [LinkedIn](https://www.linkedin.com/in/manisa-shah/) | [Copilot Portfolio](https://manisa504.github.io/ProjectOps-Copilot/) | [Website](https://manisa504.github.io/manisha_repo/)
